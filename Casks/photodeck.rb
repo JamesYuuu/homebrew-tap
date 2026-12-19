@@ -1,6 +1,6 @@
 cask "photodeck" do
-  version "1.3.3"
-  sha256 "491e00aeb09c3528c3b50828647a911310b6fa13d026bf018918145c620df9c4"
+  version "2.3.2"
+  sha256 "a49b6266a844c20e51cdff22b54b74c20946cbadf7a7da4a1148772151c7013e"
 
   url "https://github.com/JamesYuuu/PhotoDeck-Release/releases/download/v#{version}/PhotoDeck.dmg"
   name "PhotoDeck"
