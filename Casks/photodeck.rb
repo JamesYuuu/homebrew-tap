@@ -1,19 +1,20 @@
 cask "photodeck" do
-  version "2.3.2"
-  sha256 "a49b6266a844c20e51cdff22b54b74c20946cbadf7a7da4a1148772151c7013e"
+  version "2.3.3"
+  sha256 "c9488f79b89353db4585d5b190fe9e81de895338085d578243e2e95618a5fa24"
 
   url "https://github.com/JamesYuuu/PhotoDeck-Release/releases/download/v#{version}/PhotoDeck.dmg"
   name "PhotoDeck"
   desc "Native photo viewer"
   homepage "https://github.com/JamesYuuu/PhotoDeck-Release"
 
+  depends_on arch: :arm64
   depends_on macos: :sequoia
 
   app "PhotoDeck.app"
 
   zap trash: [
-    "~/Library/Application Support/PhotoDeck",
-    "~/Library/Caches/PhotoDeck",
+    "~/Library/Caches/com.jamesyu.PhotoDeck/Thumbnails-v1",
+    "~/Library/Caches/PhotoDeck/Thumbnails-v1",
     "~/Library/Preferences/com.jamesyu.PhotoDeck.plist",
     "~/Library/Saved Application State/com.jamesyu.PhotoDeck.savedState",
   ]
